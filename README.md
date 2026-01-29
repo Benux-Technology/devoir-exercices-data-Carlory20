@@ -6,4 +6,4 @@
 - Exercice 3 : Data frame étudiants
 
 ## Auteur
-Carlory
+Carlory ELIANTUS
